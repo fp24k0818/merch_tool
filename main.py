@@ -4,11 +4,11 @@ from datetime import datetime
 
 
 def main():
-    # ===== test.csv 読み込み =====
+    # ===== input.csv 読み込み =====
     try:
-        df = pd.read_csv("test.csv", encoding="utf-8-sig")
+        df = pd.read_csv("input.csv", encoding="utf-8-sig")
     except FileNotFoundError:
-        print("❌ test.csv が見つかりません")
+        print("❌ input.csv が見つかりません")
         print("→ main.py と同じフォルダに置いてください")
         return
 
