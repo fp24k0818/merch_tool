@@ -11,3 +11,21 @@ __pycache__/
 
 # macOS
 .DS_Store
+
+# Python仮想環境
+.venv/
+venv/
+
+# 秘密情報
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Claudeのローカル設定
+.claude/settings.local.json
+
+# 鍵を置くファイルは git に入れない（.dev.vars の仲間）
+.dev.vars
+.dev.vars.*
